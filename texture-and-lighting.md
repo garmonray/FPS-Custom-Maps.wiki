@@ -1,1 +1,2 @@
-t
+My goal for evoking theme and enhancing immersion with my textures was try and relate it to my title of the game. I wanted some the sections to be half relaxation and half chaotic with theme ranging from completely horrific to make players feel like they're in a haunted house and themes that are more chill to give the player of a calm and relaxing immersion.
+<img width="1444" height="684" alt="Screenshot 2026-03-13 134432" src="https://github.com/user-attachments/assets/8e9f53d5-f871-4c7d-adc8-9f7a05855d58" />
