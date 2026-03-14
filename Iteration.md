@@ -1,1 +1,1 @@
-1
+While I didn't get to playtest my map on that day, I saw some things that I wanted to make changes to and improve from my gray box phase at least the map works. The scaling for the cover spots was a little too big to the point where the player can maneuver around and would get stuck, so I was thinking about trying to scale down the cover spots but it would really be a cover sport if it was small, so I decided to stretch the room, specifically the theater tower and neighborhood, to accommodate for the big scaling.
