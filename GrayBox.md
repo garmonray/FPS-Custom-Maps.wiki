@@ -1,1 +1,3 @@
+Now that I have the layout of my multiplayer map figured out, I was ready for my favorite part, building the map, it was kind of hard to explain what I was trying to accomplish because it was top down like showing a second floor, but I made it work and now I'm able to build and the map can show it's true colors. While this is still the gray boxing phase, I really like how it looks so far and I can't wait to see how it would look like when it's close to finish.
+
 <img width="1424" height="659" alt="Screenshot 2026-03-14 152901" src="https://github.com/user-attachments/assets/1d78a831-450b-48bc-ae8b-d37119e836d4" />
