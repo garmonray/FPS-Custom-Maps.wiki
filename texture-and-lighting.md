@@ -8,4 +8,13 @@ The goal for my textures that guide and orient the players was to put indicators
 
 ![Screenshot 2026-03-13 153301](https://github.com/user-attachments/assets/d4e13b2d-2107-4630-9e9a-7c19917fcbc1)
 
-This guides and orients the player because the arcade has a different texturing for the entrance that the player will recognize and easy to keep track,
+This guides and orients the player because the arcade has a different texturing for the entrance that the player will recognize and easy to keep track.
+
+Lighting
+
+Immersion and Theme
+
+For the lighting, I wanted to capture a similar idea with the textures and use it as a sunlight beaming down to make the player feel calm and collective and have different lighting effects like flickering lights to evoke a creepy and cautious immersion.
+
+
+<img width="667" height="817" alt="Screenshot 2026-03-14 121529" src="https://github.com/user-attachments/assets/3d344252-8dd5-4950-82d2-9a92655f162a" />
