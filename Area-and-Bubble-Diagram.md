@@ -1,1 +1,2 @@
-![Multiplayer FPS map](https://github.com/user-attachments/assets/6acb6e70-9c8a-4668-a124-d2723f05dbbb)
+
+<img width="1042" height="916" alt="Screenshot 2026-03-16 163111" src="https://github.com/user-attachments/assets/5da9a248-b759-4d02-9cc6-d705c21ac72b" />
