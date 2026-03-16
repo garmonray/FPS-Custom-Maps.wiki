@@ -1,0 +1,1 @@
+My theme for the map was to make a resort hotel except the map environment is destroyed and in ruins with weird walls and lighting to enhance immersion for the player.
