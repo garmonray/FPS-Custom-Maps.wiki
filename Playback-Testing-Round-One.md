@@ -1,1 +1,2 @@
-pbt
+Most of the feedback from my map resulted in some of the rooms being too small because of how many props I had, it scaled the room size smaller. Before playtesting, I started to notice it at first that after I did the texturing and lighting that the rooms were smaller, but I didn't do anything and waited until the playtesting to see if that was the case. When playtesting my map, everyone was having fun with the map and liked the props I added into the map and liked how it was actual chaos and that it definitely fits the tile.
+<img width="946" height="411" alt="Screenshot 2026-03-16 215300" src="https://github.com/user-attachments/assets/4bc4c200-e5c3-4d2e-9e8a-5a85d32668ea" />
