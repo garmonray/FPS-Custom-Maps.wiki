@@ -1,2 +1,3 @@
 What I iterated on from the last version of the map was the scaling the rooms on the first floor to be a little larger because my props took up a lot of space. A takeaway that I'll use to iterate my map is to make changes to the spawn points because one of the spawn points had players spawn in the floor and couldn't move. Another takeaway that I'll use to iterate my map is change some of the lighting to make it easier for players to navigate.
 <img width="946" height="411" alt="Screenshot 2026-03-16 215300" src="https://github.com/user-attachments/assets/30c4d431-c176-45be-8219-7f207d622260" />
+<img width="1066" height="469" alt="Screenshot 2026-03-20 150003" src="https://github.com/user-attachments/assets/559900fe-5d23-4928-9012-674f67c048a2" />
